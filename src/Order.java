@@ -4,7 +4,7 @@ public class Order {
 	private String customerName;
 	private String category;
 	private double amount;
-	private Status status;
+	Status status;
 	
 	public Order(int id, String customerName, String category, double amount, Status status) {
 		this.id = id;
@@ -12,5 +12,21 @@ public class Order {
 		this.category = category;
 		this.amount = amount;
 		this.status = status;
+	}
+	
+	public int getId() {
+		return id;
+	}
+	
+	public String getCategory() {
+		return category;
+	}
+	
+	public String getCustomerName() {
+		return customerName;
+	}
+	
+	public double getAmount() {
+		return amount;
 	}
 }
